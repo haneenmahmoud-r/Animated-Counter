@@ -23,4 +23,4 @@ An animated statistics counter section built using HTML, CSS, and JavaScript. Th
 
    ## Screenshots
 
-![Animated Counter](screenshots/animated-counter.png)
+![Animated Counter](Animated-Counter.png)
